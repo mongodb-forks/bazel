@@ -4,7 +4,7 @@ This is the MongoDB internal version of Bazel used for building mongodb/mongo. T
 
 ## Building
 
-To build the MongoDB fork of Bazel through the CI pipeline, first clone the branch `release-9.2.0-mongo` then run:
+To build the MongoDB fork of Bazel through the CI pipeline, first clone the branch `release-9.3.3-mongo` then run:
 
 ```
 evergreen patch -p mongodb-bazel --path mongo/evergreen.yml -y --browse

@@ -1,6 +1,6 @@
 parameters:
   - key: version
-    value: "9.2.0"
+    value: "9.3.3"
     description: bazel version
 
 functions:
@@ -129,7 +129,7 @@ buildvariants:
   run_on:
   - rhel8.8-large
   expansions:
-    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.1.1/bazel-9.1.1-linux-x86_64
+    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.3.1/bazel-9.3.1-linux-x86_64
   tasks:
   - name: build
   - name: push
@@ -139,7 +139,7 @@ buildvariants:
   run_on:
   - rhel8.8-arm64-large
   expansions:
-    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.1.1/bazel-9.1.1-linux-arm64
+    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.3.1/bazel-9.3.1-linux-arm64
   tasks:
   - name: build
   - name: push
@@ -149,7 +149,7 @@ buildvariants:
   run_on:
   - rhel83-zseries-large
   expansions:
-    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.1.1/bazel-9.1.1-dist.zip
+    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.3.1/bazel-9.3.1-dist.zip
   tasks:
   - name: build
   - name: push
@@ -159,7 +159,7 @@ buildvariants:
   run_on:
   - rhel81-power8-large
   expansions:
-    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.1.1/bazel-9.1.1-dist.zip
+    bazel_url: https://github.com/bazelbuild/bazel/releases/download/9.3.1/bazel-9.3.1-dist.zip
   tasks:
   - name: build
   - name: push

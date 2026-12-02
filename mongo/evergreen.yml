@@ -178,7 +178,7 @@ buildvariants:
 - name: macos_x86_64
   display_name: Macos x86_64
   run_on:
-  - macos-14
+  - macos-15-amd64
   expansions:
     bazel_url: https://mdb-build-public.s3.amazonaws.com/bazelisk-binaries/v1.19.0/bazelisk-darwin-amd64
   tasks:
@@ -188,7 +188,7 @@ buildvariants:
 - name: macos_arm64
   display_name: Macos arm64
   run_on:
-  - macos-14-arm64
+  - macos-15-arm64
   expansions:
     bazel_url: https://mdb-build-public.s3.amazonaws.com/bazelisk-binaries/v1.19.0/bazelisk-darwin-arm64
   tasks:
